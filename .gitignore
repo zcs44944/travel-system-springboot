@@ -1,0 +1,15 @@
+# 构建产物与依赖
+target/
+*.war
+*.jar.original
+node_modules/
+*.iml
+.idea/
+.settings/
+.classpath
+.project
+# 前端 sourcemap（体积大，已剔除）
+*.map
+.DS_Store
+Thumbs.db
+*.log

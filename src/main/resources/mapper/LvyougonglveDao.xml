@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.dao.LvyougonglveDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.entity.LvyougonglveEntity" id="lvyougonglveMap">
+        <result property="gonglvemingcheng" column="gonglvemingcheng"/>
+        <result property="gonglvefengmian" column="gonglvefengmian"/>
+        <result property="gonglvefenlei" column="gonglvefenlei"/>
+        <result property="jiaotongfangshi" column="jiaotongfangshi"/>
+        <result property="yusuan" column="yusuan"/>
+        <result property="zhuyishixiang" column="zhuyishixiang"/>
+        <result property="gonglveneirong" column="gonglveneirong"/>
+        <result property="faburiqi" column="faburiqi"/>
+        <result property="zhanghao" column="zhanghao"/>
+        <result property="xingming" column="xingming"/>
+        <result property="storeupnum" column="storeupnum"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.entity.vo.LvyougonglveVO" >
+		SELECT * FROM lvyougonglve  lvyougonglve         
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.entity.vo.LvyougonglveVO" >
+		SELECT  lvyougonglve.* FROM lvyougonglve  lvyougonglve 	
+ 		<where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.entity.view.LvyougonglveView" >
+
+		SELECT  lvyougonglve.* FROM lvyougonglve  lvyougonglve 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.entity.view.LvyougonglveView" >
+		SELECT * FROM lvyougonglve  lvyougonglve <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

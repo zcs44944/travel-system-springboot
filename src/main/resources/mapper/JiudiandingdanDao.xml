@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.dao.JiudiandingdanDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.entity.JiudiandingdanEntity" id="jiudiandingdanMap">
+        <result property="jiudianmingcheng" column="jiudianmingcheng"/>
+        <result property="jiudianleixing" column="jiudianleixing"/>
+        <result property="jiudiantupian" column="jiudiantupian"/>
+        <result property="jiudiandizhi" column="jiudiandizhi"/>
+        <result property="fangjianmingcheng" column="fangjianmingcheng"/>
+        <result property="yujiruzhu" column="yujiruzhu"/>
+        <result property="yujilidian" column="yujilidian"/>
+        <result property="ruzhutianshu" column="ruzhutianshu"/>
+        <result property="jiage" column="jiage"/>
+        <result property="yingfujine" column="yingfujine"/>
+        <result property="zhanghao" column="zhanghao"/>
+        <result property="xingming" column="xingming"/>
+        <result property="shoujihaoma" column="shoujihaoma"/>
+        <result property="beizhu" column="beizhu"/>
+        <result property="xiadanshijian" column="xiadanshijian"/>
+        <result property="ispay" column="ispay"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.entity.vo.JiudiandingdanVO" >
+		SELECT * FROM jiudiandingdan  jiudiandingdan         
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.entity.vo.JiudiandingdanVO" >
+		SELECT  jiudiandingdan.* FROM jiudiandingdan  jiudiandingdan 	
+ 		<where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.entity.view.JiudiandingdanView" >
+
+		SELECT  jiudiandingdan.* FROM jiudiandingdan  jiudiandingdan 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.entity.view.JiudiandingdanView" >
+		SELECT * FROM jiudiandingdan  jiudiandingdan <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>
