@@ -157,6 +157,20 @@ java -jar target/springboot3y0sa1ey-0.0.1-SNAPSHOT.jar
 - 本项目为个人在校期间的毕业设计整理存档，**仅供学习交流**，请勿用于商业用途。
 - 项目中的图片素材、代码模板来自公开资源，版权归原作者所有；如有侵权请联系删除。
 
+## ☕ 支持一下
+
+<p align="center">
+  <i>代码不易，如果这个项目帮到了你，欢迎请我喝杯咖啡、给我加个油 ⚡</i>
+</p>
+
+<p align="center">
+  <img src="./assets/reward-code.png" width="190" alt="微信赞赏码" />
+</p>
+
+<p align="center">
+  <sub>📱 微信扫一扫 · 金额随意 · 感谢每一份支持 💛</sub>
+</p>
+
 ---
 
 <div align="center"><sub>整理自在校毕业设计 · 仓库维护：<a href="https://github.com/zcs44944">zcs44944</a></sub></div>
